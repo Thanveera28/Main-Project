@@ -14,14 +14,14 @@ Automation testing project for the GreenKart e-commerce website using Playwright
 
 | Test Case ID | Description | Status |
 | --- | --- | --- |
-| TC_GK_001 | Verify GreenKart home page | Passed |
-| TC_GK_002 | Verify product search | Passed |
-| TC_GK_003 | Verify add to cart | Passed |
-| TC_GK_004 | Verify cart items | Passed |
-| TC_GK_005 | Verify checkout process | Passed |
-| TC_GK_006 | Verify place order | Passed |
-| TC_GK_007 | Verify country selection | Passed |
-| TC_GK_008 | Verify order success message | Passed |
+| TC_GK_001_001 | Verify GreenKart home page | Passed |
+| TC_GK_002_001 | Verify product search | Passed |
+| TC_GK_003_001 | Verify add to cart | Passed |
+| TC_GK_004_001 | Verify cart items | Passed |
+| TC_GK_005_001 | Verify checkout process | Passed |
+| TC_GK_006_001 | Verify place order | Passed |
+| TC_GK_007_001 | Verify country selection | Passed |
+| TC_GK_008_001 | Verify order success message | Passed |
 
 ## How to Run
 

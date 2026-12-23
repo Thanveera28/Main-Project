@@ -1,8 +1,10 @@
 
+const HomePageLocators = require('../locators/HomePageLocators');
+
 class HomePage {
     constructor(page) {
         this.page = page;
-        this.searchBox = page.locator('input[type="search"]');
+       this.searchBox = page.locator(HomePageLocators.searchBox);
     }
 
     async openApplication() {

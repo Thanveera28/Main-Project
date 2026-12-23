@@ -1,10 +1,10 @@
-
+const CartPageLocators = require('../locators/CartPageLocators');
 class CartPage {
     constructor(page) {
         this.page = page;
-        this.cartIcon = page.locator('.cart-icon');
-        this.cartItems = page.locator('.cart-items');
-        this.checkoutButton = page.getByText('PROCEED TO CHECKOUT');
+        this.cartIcon = page.locator(CartPageLocators.cartIcon);
+        this.cartItems = page.locator(CartPageLocators.cartItems);
+        this.checkoutButton = page.locator(CartPageLocators.proceedBtn);
     }
 
     async openCart() {
@@ -13,7 +13,7 @@ class CartPage {
 
     async verifyProduct(productName) {
     const product = this.page
-        .locator('.cart-items .product-name')
+        .locator(CartPageLocators.cartProductName)
         .filter({ hasText: productName })
         .first();
 
@@ -22,15 +22,15 @@ class CartPage {
 
    async removeProduct(productName) {
     const cartItem = this.page
-        .locator('.cart-preview .cart-items li')
+        .locator(CartPageLocators.cartPreviewItems)
         .filter({ hasText: productName });
 
-    await cartItem.locator('.product-remove').click();
+      await cartItem.locator(CartPageLocators.removeButton).click();
 }
 
     async getCartTotal() {
     const cartText = await this.page
-        .locator('.cart-preview')
+        .locator(CartPageLocators.cartPreview)
         .innerText();
 
     const lines = cartText
