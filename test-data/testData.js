@@ -32,4 +32,4 @@ module.exports = {
     productName: "Cucumber",
     country: "India"
   }
-};
+}; 
